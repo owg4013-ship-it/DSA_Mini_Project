@@ -1,11 +1,11 @@
 # DSA_Mini_Project
 
+Members :- 
+
+Sohel Ali ( 27600125066 )
+
+Ujjayati Sikder ( 27600125067 )
+
 Antara Maity ( 27600125068 ) 
 
 Subhankar Mondal ( 27600125069 )
-
-Surya Dey ( 27600125070 )
-
-SK NISHAN ( 27600125071 )
-
-Gunjan Das ( 27600125072 )
